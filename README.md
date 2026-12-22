@@ -14,3 +14,11 @@ Developed by:
 - Daniel Chau
 - Justin Eppolito
 - Justin Rojas
+
+## Credits
+- Background image: "FACT- The coronavirus disease (COVID-19) is caused by a virus, NOT by bacteria (cropped)"
+  by the World Health Organization, through Wikimedia Commons.
+  Source: https://commons.wikimedia.org/wiki/File:FACT-_The_coronavirus_disease_(COVID-19)_is_caused_by_a_virus,_NOT_by_bacteria_(cropped).png
+  License: CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/)
+  Changes: resized and placed on an extended blue background. The modified image is also
+  shared under CC BY-SA 3.0 IGO. This game is not endorsed by the WHO.
